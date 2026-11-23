@@ -30,6 +30,7 @@ A **geogeek** born in 2003 and a recent **Geomatics Engineering** graduate from 
 - [Kalometre](https://github.com/kaanklcrsln/Kalometre)
 - [Raven](https://github.com/kaanklcrsln/raven)
 - [Solid](https://github.com/kaanklcrsln/Solid)
+- [J.A.G.E.R.](https://github.com/kaanklcrsln/J.A.G.E.R.)
 
 ## QGIS Plugins
 
