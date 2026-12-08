@@ -24,6 +24,8 @@ A **geogeek** born in 2003 and a recent **Geomatics Engineering** graduate from 
 - [Raven](https://github.com/kaanklcrsln/raven)
 - [Solid](https://github.com/kaanklcrsln/Solid)
 - [J.A.G.E.R.](https://github.com/kaanklcrsln/J.A.G.E.R.)
+- [Steep](https://github.com/kaanklcrsln/Steep)
+- [LogFit](https://github.com/kaanklcrsln/LogFit)
 
 ## QGIS Plugins
 
